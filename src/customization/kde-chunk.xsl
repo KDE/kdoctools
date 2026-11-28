@@ -6,6 +6,8 @@
 <xsl:include href="kde-ttlpg.xsl"/>
 <xsl:include href="kde-style.xsl"/>
 
+<xsl:output indent="yes"/>
+
 <xsl:variable name="KDOCTOOLS_XSLT_VERSION">1.14</xsl:variable>
 
 <xsl:template name="make-relative-filename">
