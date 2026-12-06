@@ -61,7 +61,7 @@
 <para
 ><command
 >checkXML6</command
-> komutu, &kde; DocBook &XML; dosyalarındaki sözdizim hatalarını denetler. Bu araç, diğer DocBook tabanlı &XML; dosyaları için de kullanılabilir; ancak &kde; belgelendirmeleri dışında bir &XML; dosyası yazıyor veya düzenliyorsanız genel kullanıma daha uygun ve &kde; için özel tanımlamalar içermeyen xmllint(1) aracını kullanmalısınız.</para>
+> komutu, &kde; DocBook &XML; dosyalarındaki söz dizimi hatalarını denetler. Bu araç, diğer DocBook tabanlı &XML; dosyaları için de kullanılabilir; ancak &kde; belgelendirmeleri dışında bir &XML; dosyası yazıyor veya düzenliyorsanız genel kullanıma daha uygun ve &kde; için özel tanımlamalar içermeyen xmllint(1) aracını kullanmalısınız.</para>
 </refsect1>
 
 <refsect1>

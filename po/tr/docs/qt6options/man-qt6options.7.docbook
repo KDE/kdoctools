@@ -306,7 +306,7 @@
 > </term>
 <listitem
 ><para
->&X11;-sözdizimini kullanarak ana pencere için pencere geometrisini belirtin. Örneğin: -qwindowgeometry 100x100+50+50 </para
+>&X11;-söz dizimini kullanarak ana pencere için pencere geometrisini belirtin. Örneğin: -qwindowgeometry 100x100+50+50 </para
 ></listitem>
 </varlistentry>
 
