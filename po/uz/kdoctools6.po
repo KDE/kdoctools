@@ -2,13 +2,14 @@
 # Copyright (C) 2003, 2004, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_help4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2006-10-01 21:03+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:02+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -20,17 +21,17 @@ msgstr ""
 #: xslt.cpp:138
 #, kde-format
 msgid "Parsing stylesheet"
-msgstr ""
+msgstr "Uslublar jadvali tahlil qilinmoqda"
 
 #: xslt.cpp:161
 #, kde-format
 msgid "Parsing document"
-msgstr ""
+msgstr "Hujjat tahlil qilinmoqda"
 
 #: xslt.cpp:186
 #, kde-format
 msgid "Applying stylesheet"
-msgstr "Staylshit qoʻllanilmoqda"
+msgstr "Uslublar jadvali qöllanilmoqda"
 
 #: xslt.cpp:194
 #, kde-format
