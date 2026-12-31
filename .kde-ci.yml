@@ -10,3 +10,4 @@ Options:
  require-passing-tests-on: ['Linux', 'FreeBSD', 'Windows']
  enable-lsan: True
  per-test-timeout: 90
+ enable-ubsan: True
